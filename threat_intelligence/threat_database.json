@@ -1,0 +1,97 @@
+{
+    "database_name": "Automotive Threat Intelligence",
+    "version": "1.0",
+    "domain": "Autonomous Vehicles",
+    "threats": {
+        "GPS_JUMP": {
+            "threat_id": "TI-001",
+            "name": "Sudden GPS Spoofing",
+            "category": "GNSS Spoofing",
+            "description": "Sudden manipulation of the vehicle GPS position.",
+            "target": "GNSS Receiver",
+            "affected_systems": [
+                "Navigation",
+                "Localization",
+                "Path Planning"
+            ],
+            "indicators": [
+                "Sudden GPS displacement",
+                "GPS and vehicle speed inconsistency",
+                "Abnormal position change"
+            ],
+            "severity": "HIGH",
+            "threat_score": 90,
+            "potential_impact": [
+                "Incorrect vehicle localization",
+                "Unexpected trajectory modification",
+                "Collision risk"
+            ],
+            "recommendations": [
+                "Flag GPS data as untrusted",
+                "Cross-check independent localization sources",
+                "Notify the vehicle safety controller",
+                "Notify the SOC"
+            ]
+        },
+        "GPS_DRIFT": {
+            "threat_id": "TI-002",
+            "name": "Gradual GPS Spoofing",
+            "category": "GNSS Spoofing",
+            "description": "Progressive manipulation of GPS coordinates.",
+            "target": "GNSS Receiver",
+            "affected_systems": [
+                "Navigation",
+                "Localization",
+                "Path Planning"
+            ],
+            "indicators": [
+                "Progressive position deviation",
+                "Persistent sensor inconsistency",
+                "Abnormal displacement residual"
+            ],
+            "severity": "HIGH",
+            "threat_score": 85,
+            "potential_impact": [
+                "Progressive trajectory deviation",
+                "Incorrect navigation decisions",
+                "Loss of localization integrity"
+            ],
+            "recommendations": [
+                "Monitor displacement residuals",
+                "Cross-check GPS with independent sensors",
+                "Flag suspicious navigation data",
+                "Notify the SOC"
+            ]
+        },
+        "GPS_FREEZE": {
+            "threat_id": "TI-003",
+            "name": "GPS Freeze Attack",
+            "category": "GNSS Data Manipulation",
+            "description": "GPS position remains unchanged while the vehicle moves.",
+            "target": "GNSS Data Stream",
+            "affected_systems": [
+                "Localization",
+                "Navigation",
+                "Vehicle Tracking"
+            ],
+            "indicators": [
+                "Repeated GPS coordinates",
+                "Vehicle moving with stationary GPS",
+                "GPS and speed inconsistency"
+            ],
+            "severity": "HIGH",
+            "threat_score": 90,
+            "potential_impact": [
+                "Loss of position updates",
+                "Incorrect vehicle tracking",
+                "Unsafe navigation decisions"
+            ],
+            "recommendations": [
+                "Flag frozen GPS measurements",
+                "Check GNSS receiver availability",
+                "Use validated alternative localization",
+                "Notify the SOC"
+            ]
+        }
+    }
+}

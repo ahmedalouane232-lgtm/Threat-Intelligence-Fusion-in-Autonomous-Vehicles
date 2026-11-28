@@ -1,0 +1,5 @@
+scenario,ids_alerts,fused_alerts,unknown_alerts,incidents
+normal_clean,0,0,0,0
+spoofing_freeze,865,865,0,3
+spoofing_gradual,843,843,0,2
+spoofing_sudden,700,700,0,2

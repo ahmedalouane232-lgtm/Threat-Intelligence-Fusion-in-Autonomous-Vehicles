@@ -1,0 +1,98 @@
+[
+    {
+        "vehicle_id": "CARLA_001",
+        "threat_id": "TI-002",
+        "attack_type": "GPS_DRIFT",
+        "attack_name": "Gradual GPS Spoofing",
+        "category": "GNSS Spoofing",
+        "target": "GNSS Receiver",
+        "start_time": 30.5000004545,
+        "end_time": 31.9000004753,
+        "duration_seconds": 1.4,
+        "alert_count": 15,
+        "max_fusion_score": 67.5,
+        "severity": "MEDIUM",
+        "affected_systems": [
+            "Navigation",
+            "Localization",
+            "Path Planning"
+        ],
+        "potential_impact": [
+            "Progressive trajectory deviation",
+            "Incorrect navigation decisions",
+            "Loss of localization integrity"
+        ],
+        "recommendations": [
+            "Monitor displacement residuals",
+            "Cross-check GPS with independent sensors",
+            "Flag suspicious navigation data",
+            "Notify the SOC"
+        ],
+        "status": "OPEN",
+        "incident_id": "INC-spoofing_freeze-0001"
+    },
+    {
+        "vehicle_id": "CARLA_001",
+        "threat_id": "TI-003",
+        "attack_type": "GPS_FREEZE",
+        "attack_name": "GPS Freeze Attack",
+        "category": "GNSS Data Manipulation",
+        "target": "GNSS Data Stream",
+        "start_time": 32.0000004768,
+        "end_time": 91.8000013679,
+        "duration_seconds": 59.8,
+        "alert_count": 599,
+        "max_fusion_score": 97.0,
+        "severity": "CRITICAL",
+        "affected_systems": [
+            "Localization",
+            "Navigation",
+            "Vehicle Tracking"
+        ],
+        "potential_impact": [
+            "Loss of position updates",
+            "Incorrect vehicle tracking",
+            "Unsafe navigation decisions"
+        ],
+        "recommendations": [
+            "Flag frozen GPS measurements",
+            "Check GNSS receiver availability",
+            "Use validated alternative localization",
+            "Notify the SOC"
+        ],
+        "status": "OPEN",
+        "incident_id": "INC-spoofing_freeze-0002"
+    },
+    {
+        "vehicle_id": "CARLA_001",
+        "threat_id": "TI-001",
+        "attack_type": "GPS_JUMP",
+        "attack_name": "Sudden GPS Spoofing",
+        "category": "GNSS Spoofing",
+        "target": "GNSS Receiver",
+        "start_time": 91.9000013694,
+        "end_time": 116.9000017419,
+        "duration_seconds": 25.0,
+        "alert_count": 251,
+        "max_fusion_score": 83.0,
+        "severity": "HIGH",
+        "affected_systems": [
+            "Navigation",
+            "Localization",
+            "Path Planning"
+        ],
+        "potential_impact": [
+            "Incorrect vehicle localization",
+            "Unexpected trajectory modification",
+            "Collision risk"
+        ],
+        "recommendations": [
+            "Flag GPS data as untrusted",
+            "Cross-check independent localization sources",
+            "Notify the vehicle safety controller",
+            "Notify the SOC"
+        ],
+        "status": "OPEN",
+        "incident_id": "INC-spoofing_freeze-0003"
+    }
+]

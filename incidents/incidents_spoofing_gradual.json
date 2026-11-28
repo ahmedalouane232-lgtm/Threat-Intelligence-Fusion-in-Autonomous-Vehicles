@@ -1,0 +1,66 @@
+[
+    {
+        "vehicle_id": "CARLA_001",
+        "threat_id": "TI-002",
+        "attack_type": "GPS_DRIFT",
+        "attack_name": "Gradual GPS Spoofing",
+        "category": "GNSS Spoofing",
+        "target": "GNSS Receiver",
+        "start_time": 32.7000004873,
+        "end_time": 89.9000013396,
+        "duration_seconds": 57.2,
+        "alert_count": 573,
+        "max_fusion_score": 67.5,
+        "severity": "MEDIUM",
+        "affected_systems": [
+            "Navigation",
+            "Localization",
+            "Path Planning"
+        ],
+        "potential_impact": [
+            "Progressive trajectory deviation",
+            "Incorrect navigation decisions",
+            "Loss of localization integrity"
+        ],
+        "recommendations": [
+            "Monitor displacement residuals",
+            "Cross-check GPS with independent sensors",
+            "Flag suspicious navigation data",
+            "Notify the SOC"
+        ],
+        "status": "OPEN",
+        "incident_id": "INC-spoofing_gradual-0001"
+    },
+    {
+        "vehicle_id": "CARLA_001",
+        "threat_id": "TI-001",
+        "attack_type": "GPS_JUMP",
+        "attack_name": "Sudden GPS Spoofing",
+        "category": "GNSS Spoofing",
+        "target": "GNSS Receiver",
+        "start_time": 90.0000013411,
+        "end_time": 116.9000017419,
+        "duration_seconds": 26.9,
+        "alert_count": 270,
+        "max_fusion_score": 83.0,
+        "severity": "HIGH",
+        "affected_systems": [
+            "Navigation",
+            "Localization",
+            "Path Planning"
+        ],
+        "potential_impact": [
+            "Incorrect vehicle localization",
+            "Unexpected trajectory modification",
+            "Collision risk"
+        ],
+        "recommendations": [
+            "Flag GPS data as untrusted",
+            "Cross-check independent localization sources",
+            "Notify the vehicle safety controller",
+            "Notify the SOC"
+        ],
+        "status": "OPEN",
+        "incident_id": "INC-spoofing_gradual-0002"
+    }
+]
